@@ -1,0 +1,59 @@
+{
+    "training_profiles": [
+        "TDL-A",
+        "TDL-C"
+    ],
+    "test_profiles": [
+        "TDL-B",
+        "TDL-D"
+    ],
+    "train_samples": 1200,
+    "validation_samples": 200,
+    "test_samples_per_profile": 100,
+    "epochs": 8,
+    "snr_db": 15.0,
+    "network_trainable_parameters": 20258,
+    "training_mse_per_epoch": [
+        0.3720162060856819,
+        0.07637850309411685,
+        0.04604715066651503,
+        0.038811575969060264,
+        0.03358310838540395,
+        0.029103646849592525,
+        0.025521896282831826,
+        0.02291223128636678
+    ],
+    "validation_mse_per_epoch": [
+        0.13851322561502458,
+        0.05416571900248528,
+        0.043905909657478336,
+        0.037364293187856674,
+        0.032389951944351195,
+        0.027668149620294572,
+        0.024473347291350363,
+        0.02206236742436886
+    ],
+    "metrics": {
+        "B": {
+            "mse_ls": 0.022759792879223823,
+            "mse_lmmse": 0.00323733311437536,
+            "mse_cnn": 0.048513890085741876,
+            "ber_ls": 0.02496527777777778,
+            "ber_lmmse": 0.0158234126984127,
+            "ber_cnn": 0.029280753968253966
+        },
+        "D": {
+            "mse_ls": 0.023039742270484567,
+            "mse_lmmse": 0.003958977869478986,
+            "mse_cnn": 0.04385757820680738,
+            "ber_ls": 0.021438492063492062,
+            "ber_lmmse": 0.014092261904761903,
+            "ber_cnn": 0.026552579365079373
+        }
+    },
+    "comparison_notes": [
+        "The same QPSK bits and received noise realization are used for LS, LMMSE, and CNN BER on each test example.",
+        "LMMSE is profile-aware and uses the test profile and speed to construct its covariance.",
+        "TDL profiles are representative teaching approximations, not bit-exact 3GPP implementations."
+    ]
+}

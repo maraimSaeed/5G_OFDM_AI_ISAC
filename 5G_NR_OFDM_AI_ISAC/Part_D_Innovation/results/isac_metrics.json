@@ -1,0 +1,38 @@
+{
+    "innovation_track": "D2 - ISAC",
+    "fft_size": 256,
+    "used_subcarriers": 200,
+    "subcarrier_spacing_hz": 15000.0,
+    "bandwidth_hz": 3000000.0,
+    "carrier_frequency_hz": 3500000000.0,
+    "number_of_ofdm_symbols": 256,
+    "snr_db": 25,
+    "theoretical_range_resolution_m": 50.0,
+    "actual_targets": [
+        {
+            "name": "Target 1",
+            "range_m": 150.0,
+            "velocity_mps": 12.0,
+            "amplitude": 1.0
+        },
+        {
+            "name": "Target 2",
+            "range_m": 350.0,
+            "velocity_mps": -18.0,
+            "amplitude": 0.75
+        }
+    ],
+    "detected_targets": [
+        {
+            "range_m": 150.00000000000003,
+            "velocity_mps": 11.73096976016684,
+            "peak_db": 8.133137852906615e-12
+        },
+        {
+            "range_m": 350.00000000000006,
+            "velocity_mps": -18.183003128258605,
+            "peak_db": -2.4621338372468027
+        }
+    ],
+    "note": "Ideal frequency-domain point-target model with additive complex Gaussian noise. Range zero-padding improves display grid spacing but does not improve physical range resolution."
+}
